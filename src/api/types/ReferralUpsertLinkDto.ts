@@ -7,5 +7,6 @@ export interface ReferralUpsertLinkDto {
     referralId: string;
     /** The URL of the link */
     url: string;
+    /** type of referral link */
     type: ReferralExchange.ReferralUpsertLinkType;
 }

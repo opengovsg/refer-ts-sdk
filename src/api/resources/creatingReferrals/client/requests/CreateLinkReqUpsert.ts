@@ -17,6 +17,7 @@ import type * as ReferralExchange from "../../../../index";
 export interface CreateLinkReqUpsert {
     /** HCI code of the institution authoring this referral. */
     referrerInstitutionId: string;
+    /** The type of institution ID */
     referrerInstitutionIdType: ReferralExchange.InstitutionIdType;
     /** Name of the institution authoring this referral. */
     referrerInstitutionName: string;
@@ -24,6 +25,7 @@ export interface CreateLinkReqUpsert {
     referrerId: string;
     /** Identifier for the individual requesting the link. The individual may or may not be the referrer. Preferred to be an email. */
     requesterIdentifier: string;
+    /** Type of ID specified in referrerId. */
     referrerIdType: ReferralExchange.ReferrerIdType;
     /** Name of the doctor authoring this referral. */
     referrerName: string;

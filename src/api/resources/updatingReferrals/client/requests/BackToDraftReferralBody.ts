@@ -10,6 +10,7 @@ import type * as ReferralExchange from "../../../../index";
  *     }
  */
 export interface BackToDraftReferralBody {
+    /** The type of institution ID */
     institutionIdType: ReferralExchange.InstitutionIdType;
     /** The institution ID */
     institutionId: string;

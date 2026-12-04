@@ -3,6 +3,7 @@
 import type * as ReferralExchange from "../index";
 
 export interface ReferralActionMetadataDto {
+    /** type of referral action */
     type: ReferralExchange.ReferralActionLinkTypeV2;
     /** Human-readable label that can be displayed directly to users */
     label: string;

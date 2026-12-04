@@ -15,6 +15,7 @@ export interface CreateNoteReq {
     content?: string;
     /** Author HCI code. Must be already tied to your system. */
     authorHciCode: string;
+    /** The type of institution ID */
     institutionIdType: ReferralExchange.InstitutionIdType;
     /** The institution ID */
     institutionId: string;

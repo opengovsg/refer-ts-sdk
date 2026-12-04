@@ -13,6 +13,7 @@ import type * as ReferralExchange from "../../../../index";
 export interface GetReferralActionLinkReq {
     /** Identifier for the individual requesting the referral. Preferred to be an email. */
     requesterIdentifier: string;
+    /** The type of institution ID */
     institutionIdType: ReferralExchange.InstitutionIdType;
     /** The institution ID */
     institutionId: string;

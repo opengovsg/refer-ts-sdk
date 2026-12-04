@@ -17,6 +17,7 @@ export interface CancelReferralReq {
     cancelledByName?: string;
     /** Reason for cancelling the referral */
     cancelNote: string;
+    /** The type of institution ID */
     institutionIdType: ReferralExchange.InstitutionIdType;
     /** The institution ID */
     institutionId: string;

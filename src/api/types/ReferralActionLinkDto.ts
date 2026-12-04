@@ -7,6 +7,7 @@ export interface ReferralActionLinkDto {
     referralId: string;
     /** The URL of the link */
     url: string;
+    /** type of referral link */
     type: ReferralExchange.ReferralActionLinkType;
     /** Human-readable label that can be displayed directly to users */
     label: string;
