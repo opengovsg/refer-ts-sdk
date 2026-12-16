@@ -35,6 +35,7 @@ export const TimelineEventType = {
     ReferralSenderHciChanged: "referral.sender-hci-changed",
     ReferralOfferingFallback: "referral.offering-fallback",
     ReferralRedriven: "referral.redriven",
+    ReferralMoreDetailsRequested: "referral.more-details-requested",
     AttachmentUploaded: "attachment.uploaded",
 } as const;
 export type TimelineEventType = (typeof TimelineEventType)[keyof typeof TimelineEventType];
